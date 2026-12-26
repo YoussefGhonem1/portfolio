@@ -14,7 +14,7 @@ export default function FeaturesSwiper(props) {
     <div className="py-8 bg-gradient-to-br from-gray-900 to-gray-950 rounded-md">
       <div className="max-w-5xl mx-auto px-4">
         <h2 className="text-2xl md:text-3xl font-bold text-white mb-8 text-center">
-          Featured Work
+          What I Do
         </h2>
 
         <Swiper

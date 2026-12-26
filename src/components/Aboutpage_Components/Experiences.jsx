@@ -4,9 +4,26 @@ const experiences = [
     company: "Self-Employed",
     date: "Oct 2025 – Present",
     points: [
-      "Developed and published multiple apps (e.g., Alnoorfood, Mkanak) to Google Play and App Store.",
-      "Integrated and optimized RESTful APIs with a Laravel backend.",
-      "Built custom automation tools and games using Android Accessibility Services and AdMob."
+      "Build and publish Flutter apps end to end, including Mkanak (property rental) and Cipher (party games) on Google Play.",
+      "Maintained the Alnoor Food delivery app: fixed bugs, improved the UI, and released it on Google Play and the App Store.",
+      "Integrated RESTful APIs with PHP and Laravel backends, plus Firebase services and Paymob payments.",
+      "Developed a custom Android automation tool using Flutter, Firebase and Android Accessibility Services."
+    ]
+  },
+  {
+    role: "Part-time Programming Instructor",
+    company: "iSchool",
+    date: "Jul 2026 – Present",
+    points: [
+      "Teach programming fundamentals, OOP and problem-solving strategies to students."
+    ]
+  },
+  {
+    role: "Part-time Programming Instructor",
+    company: "EYouth",
+    date: "Jun 2026 – Present",
+    points: [
+      "Lead interactive programming sessions and manage them to meet their learning objectives."
     ]
   },
   {
@@ -14,9 +31,8 @@ const experiences = [
     company: "Link Development",
     date: "Jul 2025 – Aug 2025",
     points: [
-      "Developed cross-platform mobile apps using Flutter with clean code, state management, Firebase, and API integration.",
-      "Collaborated in Agile environments to design features and implement interactive UI components and animations.",
-      "Built a seamless e-commerce mobile application using Flutter and Dart, featuring secure product browsing and a clean UI."
+      "Built a cross-platform e-commerce app with Flutter, Riverpod and Firebase (Authentication, Firestore, Storage) in an Agile environment.",
+      "Applied Clean Architecture and structured state management to keep the codebase maintainable."
     ]
   }
 ];
@@ -52,4 +68,4 @@ export default function Experience() {
       ))}
     </div>
   );
-}
+}

@@ -1,5 +1,5 @@
 const highlights = [
-  { subtitle: "Developed and published multiple cross-platform mobile applications (e.g., Alnoorfood, Mkanak) to Google Play and the App Store." },
+  { subtitle: "Developed and published multiple cross-platform mobile applications (e.g., Cipher, Mkanak, Alnoor Food) to Google Play and the App Store." },
   { subtitle: "Implemented Clean Architecture and BLOC state management to ensure highly scalable, maintainable, and testable codebases." },
   { subtitle: "Integrated and optimized RESTful APIs with Laravel backends, alongside extensive use of Firebase (Auth, Firestore, Storage, Notifications)." },
   { subtitle: "Built custom automation tools and interactive games utilizing Android Accessibility Services and AdMob/Unity ads integrations." },

@@ -15,7 +15,9 @@ import {
   FaMapMarkedAlt,
   FaBell,
   FaAd,
-  FaUniversalAccess
+  FaUniversalAccess,
+  FaVial,
+  FaLanguage
 } from "react-icons/fa";
 import {
   SiFlutter,
@@ -43,6 +45,7 @@ const skills = {
     { name: "Google Maps & Location", icon: <FaMapMarkedAlt className="text-red-400" /> },
     { name: "Push Notifications", icon: <FaBell className="text-yellow-500" /> },
     { name: "AdMob & Monetization", icon: <FaAd className="text-blue-300" /> },
+    { name: "Localization (Arabic & English)", icon: <FaLanguage className="text-cyan-300" /> },
     { name: "Android Accessibility Services", icon: <FaUniversalAccess className="text-indigo-400" /> },
   ],
   "Engineering & Electronics": [
@@ -55,7 +58,8 @@ const skills = {
     { name: "Laravel", icon: <SiLaravel className="text-red-500" /> },
     { name: "RESTful APIs", icon: <FaCode className="text-green-300" /> },
     { name: "MySQL", icon: <SiMysql className="text-blue-400" /> },
-    { name: "Firebase (Firestore, Auth)", icon: <SiFirebase className="text-yellow-500" /> },
+    { name: "SQLite & Hive", icon: <FaDatabase className="text-yellow-300" /> },
+    { name: "Firebase (Firestore, Auth, FCM, Remote Config)", icon: <SiFirebase className="text-yellow-500" /> },
   ],
   "Web Technologies (Basic)": [
     { name: "HTML5", icon: <SiHtml5 className="text-orange-500" /> },
@@ -65,6 +69,7 @@ const skills = {
   "Tools & Version Control": [
     { name: "Git & GitHub", icon: <FaGithub className="text-white" /> },
     { name: "VS Code", icon: <VscVscode className="text-blue-400" /> },
+    { name: "Unit & Widget Testing", icon: <FaVial className="text-green-400" /> },
     { name: "Postman", icon: <SiPostman className="text-orange-400" /> },
     { name: "Figma (Basic)", icon: <SiFigma className="text-pink-400" /> },
   ],

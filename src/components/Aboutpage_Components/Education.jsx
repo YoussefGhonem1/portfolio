@@ -1,8 +1,21 @@
 const education = [
   {
-    degree: "Bachelor’s Degree in Electronics & Communications Engineering",
+    degree: "Bachelor’s Degree in Electrical Engineering",
     school: "Port Said University",
-    date: "2021 – 2026",
+    date: "Sep 2021 – Jul 2026",
+    location: "Egypt",
+    details: "Communications and Electronics. Grade: Very Good. Graduation project (Aura): Excellent.",
+  },
+  {
+    degree: "Cross-Platform Mobile App Developer",
+    school: "Digital Egypt Pioneers Program (DEPI)",
+    date: "Jun 2025 – Dec 2025",
+    location: "MCIT",
+  },
+  {
+    degree: "Full Stack Web Development with PHP and Laravel",
+    school: "Information Technology Institute (ITI)",
+    date: "Aug 2024 – Oct 2024",
     location: "Egypt",
   },
 ];
@@ -21,6 +34,9 @@ export default function Education() {
             <span className="block text-gray-300 text-sm mt-1">
               {edu.school} — {edu.location}
             </span>
+            {edu.details && (
+              <span className="block text-gray-400 text-sm mt-1">{edu.details}</span>
+            )}
           </div>
 
           {/* Right Side */}

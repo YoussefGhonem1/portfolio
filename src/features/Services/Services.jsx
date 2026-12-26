@@ -52,7 +52,7 @@ const Features = [
   },
   {
     title: "API Integration",
-    desc: "Seamlessly connecting mobile apps with RESTful backends (Laravel/Node).",
+    desc: "Seamlessly connecting mobile apps with RESTful backends (PHP/Laravel).",
     icon: <FaPlug className="text-red-700 text-4xl" />,
   },
   {
